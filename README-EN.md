@@ -1,6 +1,6 @@
 <div align="center">
 
-**English** | [العربية](README-AR.md)
+**English** | [العربية](README.md)
 
 # Baladeno Map
 
@@ -49,7 +49,7 @@ The project is at the foundation stage: documentation and license are in place, 
 | --- | --- |
 | Stage | Project foundation |
 | Source code | Not started |
-| Documentation | `README-EN.md` (this file), [`README-AR.md`](README-AR.md) |
+| Documentation | [`README.md`](README.md) (Arabic), `README-EN.md` (this file) |
 | License | GNU GPL v3.0 |
 
 ## Planned scope
